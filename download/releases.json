@@ -3,6 +3,14 @@
     "princess-town": {
       "releases": [
         {
+          "version": "1.0.97",
+          "versionCode": 10097,
+          "file": "princess-town-1.0.97.apk",
+          "size": 2496649,
+          "sha256": "dc66e6cced4b94231071e3f0292e1e58a0ecf1dada50716a10043a6fc92402b7",
+          "date": "2026-12-11"
+        },
+        {
           "version": "1.0.96",
           "versionCode": 10096,
           "file": "princess-town-1.0.96.apk",
